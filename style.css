@@ -1,0 +1,67 @@
+#parent{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(bisque, whitesmoke);
+}
+body{
+    font-family: calibri;
+}
+#phoneimg{
+    position: absolute;
+    height: 90%;
+    top: 10%;
+    right: 10%;
+}
+p{
+    position: absolute;
+    margin: 13%;
+}
+#simp{
+    /* font-weight: 600; */
+    color: darkred;
+    font-size: 4.0em;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+#free{
+    background-color: red;
+    border-radius: 5px;
+    padding: 10px;
+    width: 250px;
+    color: white;
+}
+#get{
+    position: absolute;
+    color: red;
+    left: 60%;
+}
+#logoimg{
+    position: absolute;
+    height: 4%;
+    top: 2%;
+    left: 2%;
+}
+#linkdiv{
+    position: absolute;
+    color: black;
+    gap: 25px;
+    left: 12%;
+    top: 2%;
+    display: flex;
+}
+#start{
+    position: absolute;
+    right: 5%;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    top: 1%;
+    border-radius: 5px;
+    width: 100px;
+    text-align: center;
+}
